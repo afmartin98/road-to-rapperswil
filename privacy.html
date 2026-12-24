@@ -30,17 +30,17 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Triathlon training app by Martin Affolter, Zürich, Switzerland. Effective 24 October 2026.</p>
+  <p class="meta">Triathlon training app by Martin Affolter, Zürich, Switzerland. Effective 24 December 2026.</p>
 
   <div class="summary">
-    <p><strong>In short:</strong> the app has no accounts, no servers, no analytics, no advertising and no tracking. Your training and health data stay on your devices and in your own iCloud. The developer cannot see any of it.</p>
+    <p><strong>In short: no analytics, no advertising and no tracking. Your training and health data stay on your devices and in your own iCloud, with one exception that you switch on yourself: the AI coach sends what it needs for an answer to the AI company you choose. The developer stores none of your training or health data.</p>
   </div>
 
   <h2>1. What the app does</h2>
-  <p>The app turns your training plan into a calendar, matches it with the workouts you record, and shows your fitness, recovery and race preparation. All calculations happen on your device.</p>
+  <p>The app turns your training plan into a calendar, matches it with the workouts you record, and shows your fitness, recovery and race preparation. All calculations happen on your device. An optional AI coach can answer questions about your training (section 5).</p>
 
   <h2>2. Data the developer collects</h2>
-  <p>None. The app does not send any data to the developer or to any server operated by the developer. There is no user account, no sign-up and no usage statistics.</p>
+  <p>None, unless you sign in to the included AI coach (section 5). Without it there is no user account, no sign-up and no data sent to the developer. There are no usage statistics in either case.</p>
 
   <h2>3. Where your data is stored</h2>
   <table>
@@ -48,7 +48,7 @@
     <tr><td>Training plans, recorded workouts, your notes and edits, profile and settings</td><td>On your device, and in the private iCloud database of your Apple Account, so your iPhone, iPad and Mac stay in sync. Only you can access it.</td></tr>
     <tr><td>Plan files (.xlsx) and Zwift workout files (.zwo)</td><td>In the app's folder in your iCloud Drive (or on your device if iCloud Drive is off).</td></tr>
     <tr><td>Per-second workout recordings</td><td>On each device only.</td></tr>
-    <tr><td>Keys you enter (Garmin, Strava, intervals.icu)</td><td>In your iCloud Keychain, encrypted by Apple.</td></tr>
+    <tr><td>Keys you enter (Garmin, Strava, intervals.icu, AI providers) and your sign-in to the included coach</td><td>In your iCloud Keychain, encrypted by Apple.</td></tr>
     <tr><td>Data read from Apple Health</td><td>Used on your device while the app runs. It is not stored in iCloud and not sent anywhere.</td></tr>
   </table>
 
@@ -61,26 +61,39 @@
     <li><strong>Apple Health</strong> (read only, with your permission): resting heart rate, heart rate variability, sleep and weight. The app never writes to Apple Health.</li>
   </ul>
 
-  <h2>5. Notifications</h2>
+  <h2>5. AI coach (optional)</h2>
+  <p>The coach is off until you agree to it and connect it in the app. Its answers come from an AI, can be wrong and are no medical advice.</p>
+  <p><strong>What is sent:</strong> your questions and the photos you add, and what is needed to answer: planned and recorded workouts with your notes, profile values (such as first name, weight, FTP, heart rate zones and race), sleep, HRV, resting heart rate, Body Battery and stress, including values from Apple Health if you connected it, and what you asked the coach to remember. If the morning check is on, a summary of your night and your plan is sent once a day. Photos are made smaller and sent without their location. For web searches the coach is told never to include health data or names.</p>
+  <p><strong>Who receives it</strong> depends on your choice. These companies process data in the USA and other countries under their own terms:</p>
+  <ul>
+    <li><strong>Your own key:</strong> the data goes directly from your device to the company you picked: Anthropic (<a href="https://www.anthropic.com/legal/privacy">Claude</a>), OpenAI (<a href="https://openai.com/policies/privacy-policy">ChatGPT</a>) or Google (<a href="https://policies.google.com/privacy">Gemini</a>). The developer receives nothing.</li>
+    <li><strong>Included coach (invited friends):</strong> the data goes through a server run by the developer at Supabase (Zürich region) to Anthropic. The server passes questions and answers on and does not store or log their content.</li>
+  </ul>
+  <p><strong>What the included coach's server stores:</strong> a scrambled (hashed) form of the user ID you get from Sign in with Apple, when you signed up, scrambled sign-in tokens, and per month the number of requests and what they cost, to keep the allowance. Your name and email address are not requested. Supabase, as host, may keep technical logs such as IP addresses for a short time.</p>
+  <p><strong>On your devices:</strong> chats and their summary stay on the device where you had them. Single facts you ask the coach to remember sync through your iCloud with the app's settings; you can read and delete them in the coach settings.</p>
+  <p><strong>Stopping and deleting:</strong> remove the key or sign out in the coach settings, and nothing more is sent. "Delete coach account" removes your account and sign-in from the server at once. The monthly cost record stays under the scrambled ID, so that a new account doesn't refill the allowance. For data the AI companies hold, their own policies apply.</p>
+
+  <h2>6. Notifications</h2>
   <p>Reminders and workout results are local notifications created on your device. No push service run by the developer is involved.</p>
 
-  <h2>6. Beta testing with TestFlight</h2>
+  <h2>7. Beta testing with TestFlight</h2>
   <p>If you test the app through Apple's TestFlight, Apple may share with the developer the crash reports and the feedback (including screenshots) that you choose to send, plus your name and email address as given in TestFlight. See Apple's TestFlight terms and privacy policy.</p>
 
-  <h2>7. Deleting your data</h2>
+  <h2>8. Deleting your data</h2>
   <ul>
     <li>Delete the app from your devices to remove local data.</li>
     <li>Remove its iCloud data in Settings › your name › iCloud › Manage Account Storage.</li>
-    <li>Revoke the keys you created in Garmin Connect, Strava and intervals.icu at any time in those services.</li>
+    <li>Delete the coach account in the coach settings, if you have one (section 5).</li>
+    <li>Revoke the keys you created in Garmin Connect, Strava, intervals.icu and with AI providers at any time in those services.</li>
   </ul>
 
-  <h2>8. Children</h2>
+  <h2>9. Children</h2>
   <p>The app is not directed at children under 16.</p>
 
-  <h2>9. Changes</h2>
+  <h2>10. Changes</h2>
   <p>If this policy changes, the new version is published on this page with a new effective date.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <p>Questions about privacy: <a href="mailto:martin.affolter98@gmail.com">martin.affolter98@gmail.com</a></p>
 
   <footer>Developer: Martin Affolter, Zürich, Switzerland.</footer>
