@@ -30,40 +30,44 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Triathlon training app by Martin Affolter, Zürich, Switzerland. Effective 24 December 2026.</p>
+  <p class="meta">Triathlon training app by Martin Affolter, Zürich, Switzerland. Effective 30 December 2026.</p>
 
   <div class="summary">
-    <p><strong>In short: no analytics, no advertising and no tracking. Your training and health data stay on your devices and in your own iCloud, with one exception that you switch on yourself: the AI coach sends what it needs for an answer to the AI company you choose. The developer stores none of your training or health data.</p>
+    <p><strong>In short: no analytics, no advertising and no tracking.</strong> Your training and health data stay on your devices and in your own iCloud, except where you switch something on yourself: the AI coach sends what it needs for an answer to the AI company you choose, and workouts or planned sessions go to Strava or intervals.icu if you ask for it. The developer stores none of your training or health data.</p>
   </div>
 
   <h2>1. What the app does</h2>
   <p>The app turns your training plan into a calendar, matches it with the workouts you record, and shows your fitness, recovery and race preparation. All calculations happen on your device. An optional AI coach can answer questions about your training (section 5).</p>
 
   <h2>2. Data the developer collects</h2>
-  <p>None, unless you sign in to the included AI coach (section 5). Without it there is no user account, no sign-up and no data sent to the developer. There are no usage statistics in either case.</p>
+  <p>None, unless you sign in to the included AI coach (section 5). Without it there is no user account, no sign-up and no data collected by the developer. If you sign in to Strava with your normal account, that sign-in passes through the developer's server, which stores nothing (section 4). There are no usage statistics in either case.</p>
 
   <h2>3. Where your data is stored</h2>
   <table>
     <tr><th>Data</th><th>Where it lives</th></tr>
     <tr><td>Training plans, recorded workouts, your notes and edits, profile and settings</td><td>On your device, and in the private iCloud database of your Apple Account, so your iPhone, iPad and Mac stay in sync. Only you can access it.</td></tr>
     <tr><td>Plan files (.xlsx) and Zwift workout files (.zwo)</td><td>In the app's folder in your iCloud Drive (or on your device if iCloud Drive is off).</td></tr>
+    <tr><td>Your gym log: exercises, sets, weights, templates and the heart rate read over Bluetooth</td><td>On your device, and in your private iCloud database.</td></tr>
     <tr><td>Per-second workout recordings</td><td>On each device only.</td></tr>
     <tr><td>Keys you enter (Garmin, Strava, intervals.icu, AI providers) and your sign-in to the included coach</td><td>In your iCloud Keychain, encrypted by Apple.</td></tr>
-    <tr><td>Data read from Apple Health</td><td>Used on your device while the app runs. It is not stored in iCloud and not sent anywhere.</td></tr>
+    <tr><td>Data read from Apple Health</td><td>On your device only. Workouts are kept there; the other values are read while the app runs. None of it is stored in iCloud. It leaves your device only if you agree to the AI coach (section 5).</td></tr>
   </table>
 
   <h2>4. Services you choose to connect</h2>
-  <p>Connections are optional and use your own keys or logins. The app talks to these services directly from your device; the developer is not involved and receives nothing. Each service's own privacy policy applies to the data it holds.</p>
+  <p>Connections are optional and use your own keys or logins. The app exchanges your data with these services directly from your device; the developer receives none of it. Each service's own privacy policy applies to the data it holds.</p>
   <ul>
     <li><strong>Garmin Connect</strong> (read only, with your personal API key): activities and their recordings, sleep, HRV, resting heart rate, Body Battery, stress, heart rate zones and fitness age.</li>
-    <li><strong>Strava</strong> (read only, through your own Strava API application and login): activities and their recordings.</li>
-    <li><strong>intervals.icu</strong> (with your API key): the app adds your planned bike workouts to your intervals.icu calendar so they reach Zwift. It removes them again when you take them off Zwift.</li>
-    <li><strong>Apple Health</strong> (read only, with your permission): resting heart rate, heart rate variability, sleep and weight. The app never writes to Apple Health.</li>
+    <li><strong>Strava</strong> (with your Strava account, or your own Strava API application): the app reads activities and their recordings. If you switch it on, it also sends your workouts to your Strava account, for a gym workout with exercises, sets, repetitions and heart rate. Gym weights are never sent. Signing in with your Strava account, renewing that sign-in and disconnecting pass through a server run by the developer at Supabase, which adds the app's secret key. It stores and logs nothing and never sees your workouts. Supabase, as host, may keep technical logs such as IP addresses for a short time.</li>
+    <li><strong>intervals.icu</strong> (with your API key): the app adds your planned workouts (rides, runs and swims) to your intervals.icu calendar, for example so that rides reach Zwift. It removes them again when you take them off.</li>
+    <li><strong>Apple Health</strong> (read only, with your permission): workouts with heart rate, distance, power and route, resting heart rate, heart rate variability, sleep and weight. The app never writes to Apple Health.</li>
+    <li><strong>Heart rate over Bluetooth</strong>: during a gym workout the app can read your heart rate from a watch or chest strap, only after you tap Connect. It stops when the workout ends.</li>
+    <li><strong>Weather for your race</strong> (<a href="https://open-meteo.com/en/terms">Open-Meteo</a>): for the forecast the app sends the place and date of your race, nothing about you. Like any website, Open-Meteo sees your IP address.</li>
   </ul>
 
   <h2>5. AI coach (optional)</h2>
   <p>The coach is off until you agree to it and connect it in the app. Its answers come from an AI, can be wrong and are no medical advice.</p>
-  <p><strong>What is sent:</strong> your questions and the photos you add, and what is needed to answer: planned and recorded workouts with your notes, profile values (such as first name, weight, FTP, heart rate zones and race), sleep, HRV, resting heart rate, Body Battery and stress, including values from Apple Health if you connected it, and what you asked the coach to remember. If the morning check is on, a summary of your night and your plan is sent once a day. Photos are made smaller and sent without their location. For web searches the coach is told never to include health data or names.</p>
+  <p><strong>What is sent:</strong> your questions and the photos you add, and what is needed to answer: planned and recorded workouts with your notes, your gym workouts with weights, profile values (such as first name, weight, FTP, heart rate zones and race), sleep, HRV, resting heart rate, Body Battery and stress, including workouts and values from Apple Health if you connected it, and what you asked the coach to remember. If the morning check is on, a summary of your night and your plan is sent once a day. Photos are made smaller and sent without their location. For web searches the coach is told never to include health data or names. Workouts that are only on Strava are not sent to the coach.</p>
+  <p><strong>Speaking with the coach:</strong> when you speak a question, Apple's speech recognition turns it into text, and the recording may be sent to Apple for that. The coach's voice is made on your device and sent to no one.</p>
   <p><strong>Who receives it</strong> depends on your choice. These companies process data in the USA and other countries under their own terms:</p>
   <ul>
     <li><strong>Your own key:</strong> the data goes directly from your device to the company you picked: Anthropic (<a href="https://www.anthropic.com/legal/privacy">Claude</a>), OpenAI (<a href="https://openai.com/policies/privacy-policy">ChatGPT</a>) or Google (<a href="https://policies.google.com/privacy">Gemini</a>). The developer receives nothing.</li>
